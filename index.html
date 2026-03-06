@@ -14,9 +14,16 @@
 
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+
 </head>
 
 <body>
+    <div class="cursor"></div>
 
     <nav>
 
@@ -53,11 +60,17 @@
 
     <section id="about">
 
-        <h2>👨‍💻 About Me</h2>
+        <h2>👨‍💻 Giới thiệu bản thân</h2><br>
 
         <p>
-            Flutter Developer đam mê xây dựng ứng dụng mobile với UI đẹp
-            và hiệu năng tốt. Có kinh nghiệm Flutter, Firebase và ASP.NET Core.
+            Hi, tôi là Nguyễn Chính Tấn 👋 <br><br>
+
+            Tôi là một developer yêu thích việc xây dựng các ứng dụng web và mobile.
+            Tôi có kinh nghiệm với Flutter, ASP.NET, Firebase và các công nghệ hiện đại. <br>
+
+            Tôi thích biến ý tưởng thành sản phẩm thực tế, từ thiết kế giao diện cho đến phát triển backend.
+            Ngoài lập trình, tôi cũng quan tâm đến UI/UX và trải nghiệm người dùng để tạo ra những ứng dụng đẹp và dễ sử
+            dụng.
         </p>
 
     </section>
@@ -66,76 +79,75 @@
 
     <section id="projects">
 
-        <h2>🚀 Projects</h2>
+        <h2>🚀 Dự án</h2>
 
-        <div class="carousel">
+        <div class="projects-container">
 
 
-            <div class="carousel-track">
+            <!-- PROJECT 1 -->
 
-                <!-- PROJECT 1 -->
+            <div class="project-card">
 
-                <div class="project-card">
+                <img src="images/project1.png">
 
-                    <img src="images/project1.png">
+                <div class="overlay">
 
-                    <div class="overlay">
+                    <h3>SnapSpot</h3>
 
-                        <h3>SnapSpot</h3>
+                    <p>
+                        Ứng dụng check-in địa điểm và chia sẻ hình ảnh với bạn bè.
+                    </p>
 
-                        <p>
-                            Ứng dụng check-in địa điểm và chia sẻ hình ảnh với bạn bè.
-                        </p>
+                    <ul>
+                        <li>Flutter</li>
+                        <li>Firebase</li>
+                        <li>Mapbox</li>
+                    </ul>
 
-                        <ul>
-                            <li>Flutter</li>
-                            <li>Firebase</li>
-                            <li>Mapbox</li>
-                        </ul>
-
-                        <div class="links">
-                            <a href="https://github.com/NguyenChinhTan2003/App_Snapspot" target="_blank">Github</a>
-                            <a href="https://drive.google.com/drive/folders/1LgcZGrx2Rl5BGVt3u08iqDaahC_1-iPw?usp=sharing" target="_blank">Demo</a>
-                        </div>
-
+                    <div class="links">
+                        <a href="https://github.com/NguyenChinhTan2003/App_Snapspot" target="_blank">Github</a>
+                        <a href="https://drive.google.com/drive/folders/1LgcZGrx2Rl5BGVt3u08iqDaahC_1-iPw?usp=sharing"
+                            target="_blank">Demo</a>
                     </div>
 
                 </div>
 
-
-                <!-- PROJECT 2 -->
-
-                <div class="project-card">
-
-                    <img src="images/project2.png">
-
-                    <div class="overlay">
-
-                        <h3>Expense Manager</h3>
-
-                        <p>
-                            Ứng dụng quản lý chi tiêu cá nhân giúp theo dõi thu chi.
-                        </p>
-
-                        <ul>
-                            <li>Flutter</li>
-                            <li>ASP.NET Core API</li>
-                            <li>SQL Server</li>
-                        </ul>
-
-                        <div class="links">
-                            <a href="https://github.com/NguyenChinhTan2003/WalletApp_FE" target="_blank">Github</a>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-               
             </div>
 
-           
+
+            <!-- PROJECT 2 -->
+
+            <div class="project-card">
+
+                <img src="images/project2.png">
+
+                <div class="overlay">
+
+                    <h3>Expense Manager</h3>
+
+                    <p>
+                        Ứng dụng quản lý chi tiêu cá nhân giúp theo dõi thu chi.
+                    </p>
+
+                    <ul>
+                        <li>Flutter</li>
+                        <li>ASP.NET Core API</li>
+                        <li>SQL Server</li>
+                    </ul>
+
+                    <div class="links">
+                        <a href="https://github.com/NguyenChinhTan2003/WalletApp_FE" target="_blank">Github</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+
 
         </div>
 
@@ -144,7 +156,7 @@
 
     <section id="contact">
 
-        <h2>📞 Contact</h2>
+        <h2>📞 Liên hệ</h2>
 
         <p>Email: nguyenchinhtan2003@gmail.com</p>
         <p>Phone: 0378278185</p>
